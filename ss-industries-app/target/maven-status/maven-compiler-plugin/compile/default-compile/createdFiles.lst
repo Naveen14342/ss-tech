@@ -1,0 +1,3 @@
+com/ssindustries/app/SsIndustriesApplication.class
+com/ssindustries/app/config/SecurityConfig.class
+com/ssindustries/app/controller/HomeController.class
